@@ -1,6 +1,5 @@
 # 🤖 Pushpendra AI — Voice Assistant (FastAPI)
-
-A Gemini-style AI assistant you can talk to by **text or voice**. Built with a
+ AI assistant you can talk to by **text or voice**. Built with a
 **FastAPI** backend (async + streaming) and a **vanilla HTML/CSS/JS** frontend.
 Voice runs entirely in the browser (Web Speech API), so the API key stays safe on the server.
 
@@ -18,8 +17,7 @@ Voice runs entirely in the browser (Web Speech API), so the API key stays safe o
 gemini-voice-assistant-fastapi/
 ├── app.py                 # FastAPI backend
 ├── requirements.txt
-├── .env                   # aap banayenge (API key)
-├── .env.example
+├── .env.example          # aap banayenge (API key)
 ├── .gitignore
 ├── README.md
 ├── templates/
